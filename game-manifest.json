@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "gameId": "c5oeujygolrl",
+  "title": "無題のゲーム",
+  "versionId": "10ee3c1f-6c68-4443-9577-d6eba512aa80",
+  "snapshotAt": "2026-12-13T04:05:52.402Z",
+  "playUrl": "https://gcn-play.com/play/c5oeujygolrl",
+  "files": [
+    {
+      "path": "README.md",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 1868,
+      "sha256": "317fdc484a7e3c341da5bdfba2e3c770b248514c8a310c73eae4cf7f1d16c898"
+    },
+    {
+      "path": "index.html",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 2065905,
+      "sha256": "2f37995cc8d5e94df16e190b6133d9d8542e25a756c690307c0f16c8fe29e8b7"
+    },
+    {
+      "path": "assets/music/city_groove.wav",
+      "mime": "audio/wav",
+      "bytes": 1323044,
+      "sha256": "5a0605d11f02eeb231738b2fd7989721eb04289a3cd500481d19ed7adfdd3599"
+    },
+    {
+      "path": "assets/sfx/big_drop.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "25b72c4986f5cc87054f32ccf2ad7913c4b7179ac120119d62f6e5605bae575b"
+    }
+  ],
+  "skipped": []
+}
