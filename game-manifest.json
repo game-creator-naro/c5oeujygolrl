@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "gameId": "c5oeujygolrl",
+  "title": "ブラックホール伝説",
+  "versionId": "10ee3c1f-6c68-4443-9577-d6eba512aa80",
+  "snapshotAt": "2026-12-13T04:19:52.771Z",
+  "playUrl": "https://gcn-play.com/play/c5oeujygolrl",
+  "files": [
+    {
+      "path": "README.md",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 1877,
+      "sha256": "26dbed8dc38bd68a18d72dea718c666532bf77a09e3aaa6977c367b7681f9670"
+    },
+    {
+      "path": "index.html",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 2065905,
+      "sha256": "2f37995cc8d5e94df16e190b6133d9d8542e25a756c690307c0f16c8fe29e8b7"
+    },
+    {
+      "path": "assets/music/city_groove.wav",
+      "mime": "audio/wav",
+      "bytes": 1323044,
+      "sha256": "5a0605d11f02eeb231738b2fd7989721eb04289a3cd500481d19ed7adfdd3599"
+    },
+    {
+      "path": "assets/sfx/big_drop.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "25b72c4986f5cc87054f32ccf2ad7913c4b7179ac120119d62f6e5605bae575b"
+    }
+  ],
+  "skipped": []
+}
