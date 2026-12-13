@@ -1,4 +1,4 @@
-# 無題のゲーム
+# ブラックホール伝説
 
 ▶ 遊ぶ: https://gcn-play.com/play/c5oeujygolrl
 （このゲームが公開されていない間、上の URL は開けません）

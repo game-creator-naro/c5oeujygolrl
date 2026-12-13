@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "gameId": "c5oeujygolrl",
-  "title": "無題のゲーム",
+  "title": "ブラックホール伝説",
   "versionId": "10ee3c1f-6c68-4443-9577-d6eba512aa80",
-  "snapshotAt": "2026-12-13T04:05:52.402Z",
+  "snapshotAt": "2026-12-13T04:19:52.771Z",
   "playUrl": "https://gcn-play.com/play/c5oeujygolrl",
   "files": [
     {
       "path": "README.md",
       "mime": "text/markdown; charset=utf-8",
-      "bytes": 1868,
-      "sha256": "317fdc484a7e3c341da5bdfba2e3c770b248514c8a310c73eae4cf7f1d16c898"
+      "bytes": 1877,
+      "sha256": "26dbed8dc38bd68a18d72dea718c666532bf77a09e3aaa6977c367b7681f9670"
     },
     {
       "path": "index.html",
